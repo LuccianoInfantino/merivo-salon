@@ -1,0 +1,1278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mérivo Salon | Av. Entre Ríos 950, Buenos Aires</title>
+  <meta name="description" content="Mérivo Salon en Buenos Aires. Cortes de pelo, barba, masajes y mucho más. Vivi lo que te mereces. Reservá tu turno online. Av. Entre Ríos 950. Lun–Sáb 11:00–20:00.">
+  <meta name="keywords" content="barbería buenos aires, salon de lujo caba, corte de pelo, Mérivo, turno barbería online, av entre rios">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Mérivo Salon">
+
+  <meta property="og:type" content="business.business">
+  <meta property="og:title" content="Mérivo Salon | Buenos Aires">
+  <meta property="og:description" content="Innovando el concepto de la barbería. Cortes, barba, masajes y café. Reservá tu turno online.">
+  <meta property="og:locale" content="es_AR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mérivo Salon | Buenos Aires">
+  <meta name="twitter:description" content="Vivi lo que te mereces. Innovando el concepto de la barbería.">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BarberShop",
+    "name": "Mérivo Salon",
+    "url": "https://salonmerivo.vercel.app/",
+    "telephone": "+5491145661832",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Av. Entre Ríos 950",
+      "addressLocality": "Ciudad Autónoma de Buenos Aires",
+      "addressRegion": "Buenos Aires",
+      "postalCode": "C1080ABQ",
+      "addressCountry": "AR"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": -34.6196491, "longitude": -58.3915169 },
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+      "opens": "11:00", "closes": "20:00"
+    }],
+    "sameAs": ["https://www.instagram.com/salonmerivo/", "https://www.tiktok.com/@salonmerivo"],
+    "priceRange": "$$$",
+    "hasMap": "https://www.google.com/maps/place/M%C3%A9rivo/@-34.6196491,-58.3915169,17z",
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "95"
+    }
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,700;0,6..96,800;0,6..96,900;1,6..96,400;1,6..96,700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    /* ── @PROPERTY (spinning glow buttons) ── */
+    @property --glow-angle {
+      syntax: '<angle>';
+      inherits: false;
+      initial-value: 0deg;
+    }
+
+    /* ── TOKENS ── */
+    :root {
+      --bg:     #0c0407;
+      --bg2:    #110508;
+      --bg3:    #17070b;
+      --bg4:    #1e0a0f;
+      --text:   #f5f0e8;
+      --text2:  #c9bcad;
+      --text3:  #7a6b60;
+      --gold:   #8c5f30;
+      --gold2:  #b87d45;
+      --gold3:  #d4a862;
+      --pur:    #7a1a28;
+      --pur2:   #c23b52;
+      --border: #2a1015;
+      --white:  #fefcf9;
+      --nav-h:  70px;
+      --r:      22px;
+      --w:      min(92%, 1160px);
+    }
+
+    /* ── RESET ── */
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    html::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      background-color: #080305;
+      background-image: radial-gradient(ellipse 80% 80% at 50% -20%, rgba(122, 26, 40, 0.35), rgba(255, 255, 255, 0));
+    }
+    body {
+      font-family: 'Cormorant Garamond', serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; height: auto; display: block; }
+    a   { color: inherit; text-decoration: none; }
+    h1, h2, h3, h4 { font-family: 'Montserrat', sans-serif; line-height: 1.15; }
+    section { scroll-margin-top: var(--nav-h); }
+    #inicio { scroll-margin-top: 0; }
+
+    /* ── HELPERS ── */
+    .wrap    { width: var(--w); margin: 0 auto; }
+    .tag     { display: block; font-family: 'Montserrat', sans-serif; font-size: .68rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--gold3); margin-bottom: .75rem; }
+    .h2      { font-size: clamp(1.75rem, 4.5vw, 2.75rem); font-weight: 800; margin-bottom: 1rem; }
+    .sub     { color: var(--text2); font-size: .975rem; line-height: 1.75; max-width: 540px; }
+    .divider { width: 44px; height: 3px; background: linear-gradient(90deg, var(--gold), var(--gold2)); border-radius: 3px; margin: 1.25rem auto 0; }
+
+    /* ── BUTTONS ── */
+    .btn {
+      display: inline-flex; align-items: center; gap: .6rem;
+      background: var(--gold2); color: var(--white);
+      padding: .95rem 2.1rem; border-radius: 200px;
+      font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: .875rem;
+      letter-spacing: .05em; text-transform: uppercase;
+      transition: background .2s, transform .15s, box-shadow .2s;
+      min-height: 52px; cursor: pointer; border: none;
+    }
+    .btn:hover  { background: var(--gold3); transform: translateY(-2px); box-shadow: 0 8px 28px rgba(184,125,69,.35); }
+    .btn:active { transform: translateY(0); }
+    .btn svg    { width: 18px; height: 18px; flex-shrink: 0; }
+
+    .btn-ghost {
+      display: inline-flex; align-items: center; gap: .6rem;
+      background: transparent; color: var(--text2);
+      padding: .95rem 2.1rem; border-radius: 200px; border: 1px solid var(--border);
+      font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: .875rem;
+      letter-spacing: .05em; text-transform: uppercase;
+      transition: border-color .2s, color .2s, transform .15s;
+      min-height: 52px; cursor: pointer;
+    }
+    .btn-ghost:hover { border-color: var(--gold2); color: var(--gold2); transform: translateY(-2px); }
+    .btn-ghost svg { width: 18px; height: 18px; flex-shrink: 0; }
+
+    .btn-outline {
+      display: inline-flex; align-items: center; gap: .6rem;
+      background: rgba(184,125,69,.07); color: var(--gold2);
+      padding: .95rem 2.1rem; border-radius: 200px; border: 1px solid rgba(184,125,69,.55);
+      font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: .875rem;
+      letter-spacing: .05em; text-transform: uppercase;
+      transition: background .2s, border-color .2s, transform .15s, box-shadow .2s;
+      min-height: 52px; cursor: pointer;
+    }
+    .btn-outline:hover { background: rgba(184,125,69,.16); border-color: var(--gold2); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(184,125,69,.2); }
+
+    /* Hero glow pill */
+    .btn-hero {
+      position: relative;
+      display: inline-flex; align-items: center; gap: .6rem;
+      color: var(--white);
+      padding: 1.05rem 2.4rem; border-radius: 200px;
+      font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: .9rem;
+      letter-spacing: .06em; text-transform: uppercase;
+      min-height: 54px; cursor: pointer; border: none;
+      overflow: hidden; isolation: isolate;
+      transition: transform .2s, box-shadow .3s;
+      box-shadow: 0 0 30px rgba(184,125,69,.18);
+    }
+    .btn-hero::before {
+      content: ''; position: absolute; inset: -2px; border-radius: 200px; z-index: -2;
+      background: conic-gradient(from var(--glow-angle), transparent 20%, var(--gold2) 45%, var(--gold3) 50%, var(--gold2) 55%, transparent 80%);
+      animation: spin-glow 3s linear infinite;
+    }
+    .btn-hero::after {
+      content: ''; position: absolute; inset: 1px; border-radius: 200px; z-index: -1;
+      background: linear-gradient(134deg, #1c0a10, #0c0407);
+    }
+    .btn-hero:hover { transform: translateY(-3px); box-shadow: 0 0 50px rgba(184,125,69,.3); }
+    .btn-hero:active { transform: translateY(0); }
+    .btn-hero svg { width: 18px; height: 18px; flex-shrink: 0; position: relative; z-index: 1; }
+    .btn-hero span { position: relative; z-index: 1; }
+    @keyframes spin-glow {
+      from { --glow-angle: 0deg; }
+      to   { --glow-angle: 360deg; }
+    }
+
+    .svc-btn {
+      display: block; background: var(--gold2); color: var(--white);
+      padding: .75rem; border-radius: 200px; text-align: center;
+      font-family: 'Montserrat', sans-serif; font-size: .78rem; font-weight: 700;
+      letter-spacing: .06em; text-transform: uppercase; min-height: 44px;
+      transition: background .2s, transform .15s, box-shadow .2s;
+    }
+    .svc-btn:hover { background: var(--gold3); transform: translateY(-1px); box-shadow: 0 6px 20px rgba(184,125,69,.3); }
+
+    /* ── SKIP + PROGRESS ── */
+    .skip { position: absolute; top: -100%; left: 0; background: var(--gold2); color: var(--white); padding: .75rem 1.5rem; z-index: 9999; font-weight: 600; font-family: 'Montserrat', sans-serif; }
+    .skip:focus { top: 0; }
+    #prog { position: fixed; top: 0; left: 0; height: 3px; background: linear-gradient(90deg, var(--gold), var(--gold2)); z-index: 10000; width: 0; transition: width .1s linear; pointer-events: none; }
+
+    /* ── NAVBAR ── */
+    #nav {
+      position: fixed; top: 0; left: 0; right: 0;
+      height: var(--nav-h); z-index: 1000;
+      transition: transform .35s cubic-bezier(.4,0,.2,1), background .35s ease, box-shadow .35s ease;
+    }
+    #nav.scrolled {
+      background: rgba(12,4,7,.96);
+      backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+      box-shadow: 0 1px 0 var(--border);
+    }
+    #nav.hide { transform: translateY(-100%); }
+    .nav-in  { display: flex; align-items: center; justify-content: flex-end; height: 100%; }
+    .nav-links { display: none; list-style: none; gap: 1.75rem; align-items: center; }
+    .nav-links a { font-family: 'Montserrat', sans-serif; font-size: .8rem; font-weight: 600; color: var(--text2); transition: color .2s; letter-spacing: .04em; text-transform: uppercase; }
+    .nav-links a:hover { color: var(--gold2); }
+    .nav-links a[aria-current] { color: var(--gold2); }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .nav-links li { transition: transform .22s cubic-bezier(.34,1.4,.64,1); }
+      .nav-links li:hover { transform: scale(1.16); }
+      .nav-links li:has(+ li:hover),
+      .nav-links li:hover + li { transform: scale(1.07); }
+      .nav-links li:has(+ li + li:hover),
+      .nav-links li:hover + li + li { transform: scale(1.02); }
+    }
+
+    .nav-cta {
+      display: none;
+      position: relative;
+      background: linear-gradient(134deg, #200a10, #0c0407);
+      color: var(--white) !important;
+      padding: .5rem 1.35rem; border-radius: 100px;
+      font-family: 'Montserrat', sans-serif; font-size: .72rem; font-weight: 700;
+      letter-spacing: .08em; text-transform: uppercase;
+      border: 1px solid rgba(184,125,69,.45);
+      box-shadow: 0 0 14px rgba(184,125,69,.12);
+      min-height: 40px; align-items: center; justify-content: center;
+      transition: border-color .3s, box-shadow .3s, transform .2s;
+      animation: nav-glow-pulse 3s ease-in-out infinite;
+      overflow: hidden;
+    }
+    .nav-cta::before {
+      content: ''; position: absolute; inset: -1px; border-radius: 100px;
+      background: conic-gradient(from var(--glow-angle), transparent 30%, rgba(184,125,69,.6) 50%, transparent 70%);
+      animation: spin-glow 4s linear infinite;
+      z-index: 0;
+    }
+    .nav-cta::after {
+      content: ''; position: absolute; inset: 1px; border-radius: 100px;
+      background: linear-gradient(134deg, #200a10, #0c0407);
+      z-index: 1;
+    }
+    .nav-cta-txt { position: relative; z-index: 2; }
+    @keyframes nav-glow-pulse {
+      0%,100% { box-shadow: 0 0 14px rgba(184,125,69,.12); }
+      50%      { box-shadow: 0 0 24px rgba(184,125,69,.25); }
+    }
+    .nav-cta:hover { border-color: rgba(184,125,69,.75); box-shadow: 0 0 30px rgba(184,125,69,.3); transform: translateY(-1px); }
+
+    .burger { display: flex; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 10px; min-width: 44px; min-height: 44px; align-items: center; justify-content: center; }
+    .burger span { display: block; width: 22px; height: 2px; background: var(--text); border-radius: 2px; transition: all .3s; }
+    .burger.open span:nth-child(1) { transform: rotate(45deg) translate(5px,5px); }
+    .burger.open span:nth-child(2) { opacity: 0; }
+    .burger.open span:nth-child(3) { transform: rotate(-45deg) translate(5px,-5px); }
+
+    #drawer {
+      display: none; position: fixed; top: var(--nav-h); left: 0; right: 0;
+      background: rgba(12,4,7,.98); backdrop-filter: blur(20px);
+      z-index: 999; flex-direction: column;
+      padding: 1rem 1.5rem 1.5rem; border-bottom: 1px solid var(--border);
+    }
+    #drawer.open { display: flex; }
+    #drawer a { padding: .875rem 0; font-family: 'Montserrat', sans-serif; font-size: .9rem; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--text2); border-bottom: 1px solid var(--border); display: block; min-height: 52px; transition: color .2s; }
+    #drawer a:last-child { border: none; }
+    #drawer a:hover { color: var(--text); }
+    .d-cta {
+      background: var(--gold2) !important; color: var(--white) !important; border: none !important;
+      text-align: center; border-radius: 200px; padding: 1rem !important;
+      font-family: 'Montserrat', sans-serif; font-weight: 700 !important;
+      letter-spacing: .05em; text-transform: uppercase; margin-top: .5rem;
+      box-shadow: 0 0 20px rgba(184,125,69,.25);
+    }
+
+    @media (min-width: 768px) {
+      .nav-in    { justify-content: center; }
+      .nav-links { display: flex; }
+      .nav-cta   { display: none; }
+      .burger    { display: none; }
+    }
+
+    /* ── HERO ── */
+    #inicio {
+      position: relative; min-height: 100dvh;
+      display: flex; align-items: center; justify-content: center; text-align: center;
+      padding: calc(var(--nav-h) + 3rem) 1.25rem 5rem; overflow: hidden;
+    }
+    .h-inner { position: relative; z-index: 1; max-width: 880px; }
+
+    /* Badge chip en hero */
+    .h-chip {
+      display: inline-flex; align-items: center; gap: .45rem;
+      background: rgba(184,125,69,.1); border: 1px solid rgba(184,125,69,.25);
+      color: var(--gold3); padding: .35rem 1rem; border-radius: 100px;
+      font-family: 'Montserrat', sans-serif; font-size: .7rem; font-weight: 700;
+      letter-spacing: .12em; text-transform: uppercase; margin-bottom: 1.75rem;
+    }
+    .h-chip svg { width: 13px; height: 13px; }
+
+    /* Título principal MÉRIVO */
+    .h-title {
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      margin-bottom: .75rem; opacity: 0;
+    }
+    .h-brand {
+      font-family: 'Bodoni Moda', serif; font-weight: 900;
+      font-size: clamp(3.5rem, 12vw, 7rem); line-height: 1.0;
+      color: var(--white); letter-spacing: .04em;
+      display: flex; align-items: center; gap: .15em;
+    }
+    .h-brk {
+      font-family: 'Cormorant Garamond', serif; font-weight: 300;
+      font-size: .7em; display: inline-block; will-change: transform;
+      color: var(--gold2); opacity: .7;
+    }
+    .h-merivo {
+      display: inline-block; opacity: 0;
+    }
+    .h-salon {
+      font-family: 'Montserrat', sans-serif; font-weight: 500;
+      font-size: clamp(.65rem, 1.8vw, .85rem); letter-spacing: .45em; text-transform: uppercase;
+      color: var(--gold2); margin-top: .25rem; opacity: 0;
+    }
+
+    .h-motto {
+      font-family: 'Cormorant Garamond', serif; font-weight: 300; font-style: italic;
+      font-size: clamp(1.1rem, 2.8vw, 1.45rem); letter-spacing: .04em;
+      color: var(--text2); margin-bottom: 2rem; opacity: 0; margin-top: .5rem;
+    }
+    .h-cta { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; margin-bottom: 2.5rem; opacity: 0; }
+    .h-arrow { position: absolute; bottom: 1.75rem; left: 50%; transform: translateX(-50%); color: var(--text3); animation: bob 2s ease-in-out infinite; opacity: 0; }
+    .h-arrow svg { width: 22px; height: 22px; }
+    @keyframes bob { 0%,100% { transform: translateX(-50%) translateY(0); } 50% { transform: translateX(-50%) translateY(8px); } }
+
+    /* ── SERVICES ── */
+    #servicios { padding: 96px 0; background: rgba(0,0,0,0.2); }
+    .sec-hd { text-align: center; margin-bottom: 3.5rem; }
+    .svc-grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
+    @media (min-width: 560px) { .svc-grid { grid-template-columns: repeat(2,1fr); } }
+    @media (min-width: 900px) { .svc-grid { grid-template-columns: repeat(4,1fr); } }
+
+    .svc-card {
+      background: #0a0205; border: 1px solid var(--border); border-radius: var(--r);
+      padding: 1.75rem; position: relative; overflow: hidden;
+      transition: transform .3s, border-color .3s, box-shadow .3s;
+    }
+    .svc-card:hover { transform: translateY(-8px); border-color: rgba(184,125,69,.45); box-shadow: 0 24px 56px rgba(0,0,0,.5); }
+    .svc-top-row { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 1.5rem; }
+    .svc-icon-box {
+      width: 56px; height: 56px; flex-shrink: 0;
+      border: 1px solid rgba(184,125,69,.45); border-radius: 12px;
+      display: flex; align-items: center; justify-content: center;
+      color: var(--gold2); background: rgba(184,125,69,.06);
+    }
+    .svc-icon-box svg { width: 26px; height: 26px; }
+    .svc-icon-duo { display: flex; align-items: center; gap: 4px; }
+    .svc-icon-duo svg { width: 20px; height: 20px; }
+    .svc-num {
+      font-family: 'Montserrat', sans-serif; font-size: 4.5rem; font-weight: 800;
+      color: rgba(255,255,255,.04); line-height: 1; letter-spacing: -.03em;
+      user-select: none; pointer-events: none;
+    }
+    .svc-body  { padding: 0; text-align: left; }
+    .svc-name  { font-family: 'Montserrat', sans-serif; font-size: 1.05rem; font-weight: 700; margin-bottom: .25rem; }
+    .svc-time  { font-family: 'Montserrat', sans-serif; font-size: .68rem; font-weight: 700; color: var(--text3); text-transform: uppercase; letter-spacing: .1em; margin-bottom: .875rem; }
+    .svc-desc  { font-family: 'Cormorant Garamond', serif; font-size: 1rem; color: var(--text2); line-height: 1.65; margin-bottom: 1.25rem; }
+
+    /* ── GALLERY ── */
+    #galeria { padding: 96px 0; position: relative; background: transparent; overflow: hidden; }
+    #galeria .wrap { position: relative; z-index: 1; }
+    #galeria .sec-hd { color: var(--text); }
+
+    @keyframes gal-scroll {
+      0%   { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .gal-scroll-container {
+      overflow: hidden; width: 100%;
+      mask: linear-gradient(90deg, transparent 0%, black 8%, black 92%, transparent 100%);
+      -webkit-mask: linear-gradient(90deg, transparent 0%, black 8%, black 92%, transparent 100%);
+    }
+    .gal-infinite-scroll {
+      display: flex; gap: 1rem; width: max-content;
+      animation: gal-scroll 32s linear infinite;
+    }
+    .gal-image-item {
+      flex-shrink: 0; width: 200px; height: 267px;
+      border-radius: 16px; overflow: hidden;
+      border: 1px solid rgba(184,125,69,.15);
+      transition: transform .3s ease, filter .3s ease;
+    }
+    @media (min-width: 560px)  { .gal-image-item { width: 256px; height: 341px; } }
+    @media (min-width: 1024px) { .gal-image-item { width: 320px; height: 427px; } }
+    .gal-image-item:hover { transform: scale(1.05); filter: brightness(1.1); }
+    .gal-image-item { background: linear-gradient(135deg, #1e0b0f 0%, #2e1218 50%, #1a0a0c 100%); }
+    .gal-image-item img { width: 100%; height: 100%; object-fit: cover; object-position: top center; }
+
+    /* ── SOCIAL / REDES ── */
+    #redes { padding: 80px 0; background: rgba(0,0,0,0.2); }
+    .redes-inner { display: flex; flex-direction: column; align-items: center; gap: 2.75rem; }
+    .redes-top   { text-align: center; }
+    .redes-handle {
+      font-family: 'Bodoni Moda', serif; font-size: clamp(2rem, 7vw, 4rem); font-weight: 900;
+      margin-bottom: .5rem; letter-spacing: -.015em;
+      color: var(--text);
+    }
+    .redes-handle span { font-style: italic; color: var(--gold2); }
+    .redes-sub { color: var(--text2); font-family: 'Cormorant Garamond', serif; font-size: 1.1rem; max-width: 460px; margin: .5rem auto 0; line-height: 1.7; }
+    .redes-btns { display: flex; flex-wrap: wrap; gap: .875rem; justify-content: center; }
+
+    /* ── ABOUT ── */
+    #sobre-nosotros { padding: 96px 0; background: transparent; }
+    .about-grid { display: grid; grid-template-columns: 1fr; gap: 3rem; align-items: center; }
+    @media (min-width: 768px) { .about-grid { grid-template-columns: 1fr 1.1fr; } }
+    .about-img { position: relative; border-radius: var(--r); overflow: hidden; aspect-ratio: 4/5; border: 1px solid var(--border); }
+    .about-img img { width: 100%; height: 100%; object-fit: cover; object-position: top center; }
+    .about-badge {
+      position: absolute; bottom: 1.25rem; right: 1.25rem;
+      background: rgba(12,4,7,.9); backdrop-filter: blur(12px);
+      border: 1px solid rgba(184,125,69,.3); border-radius: 14px;
+      padding: .875rem 1.25rem; text-align: center;
+    }
+    .about-badge-n { font-family: 'Bodoni Moda', serif; font-size: 2rem; font-weight: 900; color: var(--gold2); line-height: 1; }
+    .about-badge-t { font-family: 'Montserrat', sans-serif; font-size: .62rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--text2); margin-top: .25rem; }
+    .about-p  { font-family: 'Cormorant Garamond', serif; font-size: 1.1rem; color: var(--text2); line-height: 1.85; margin-bottom: 1.25rem; }
+    .about-p em { color: var(--gold2); font-style: italic; }
+    .about-p strong { color: var(--text); font-weight: 600; }
+    .team-row { display: flex; gap: .6rem; flex-wrap: wrap; margin: 1.5rem 0 .5rem; }
+    .team-chip {
+      background: rgba(184,125,69,.1); border: 1px solid rgba(184,125,69,.25);
+      color: var(--gold2); padding: .35rem .9rem; border-radius: 100px;
+      font-family: 'Montserrat', sans-serif; font-size: .78rem; font-weight: 700; letter-spacing: .03em;
+    }
+    .chk-grid { display: grid; grid-template-columns: 1fr 1fr; gap: .875rem; margin-top: 1.5rem; }
+    .chk      { display: flex; align-items: center; gap: .6rem; color: var(--text2); font-family: 'Cormorant Garamond', serif; font-size: 1.05rem; }
+    .chk svg  { width: 15px; height: 15px; color: var(--gold2); flex-shrink: 0; }
+
+    /* ── REVIEWS ── */
+    #resenas { padding: 96px 0; background: rgba(0,0,0,0.2); }
+    .rv-stars-row { display: flex; justify-content: center; gap: 3px; margin-bottom: .5rem; }
+    .rv-stars-row svg { width: 22px; height: 22px; fill: #FFD700; color: #FFD700; }
+    .rv-sub { color: var(--text2); font-family: 'Cormorant Garamond', serif; font-size: 1rem; }
+    .rv-grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
+    @media (min-width: 600px)  { .rv-grid { grid-template-columns: repeat(2,1fr); } }
+    @media (min-width: 1024px) { .rv-grid { grid-template-columns: repeat(3,1fr); } }
+    .rv-card {
+      background: var(--bg4); border: 1px solid var(--border); border-radius: var(--r);
+      padding: 1.6rem; transition: border-color .25s, transform .25s, box-shadow .25s;
+    }
+    .rv-card:hover { border-color: rgba(184,125,69,.3); transform: translateY(-5px); box-shadow: 0 20px 48px rgba(122,26,40,.15); }
+    .rv-s { display: flex; gap: 2px; margin-bottom: .875rem; }
+    .rv-s svg { width: 15px; height: 15px; fill: #FFD700; color: #FFD700; }
+    .rv-txt  { font-family: 'Cormorant Garamond', serif; font-size: 1.05rem; color: var(--text2); line-height: 1.7; margin-bottom: 1.25rem; font-style: italic; }
+    .rv-auth { display: flex; align-items: center; gap: .75rem; }
+    .rv-av   {
+      width: 38px; height: 38px; border-radius: 50%; flex-shrink: 0;
+      background: linear-gradient(135deg, var(--pur), var(--gold2));
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: .9rem; color: var(--white);
+    }
+    .rv-name { font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: .875rem; }
+    .rv-src  { font-family: 'Cormorant Garamond', serif; font-size: .9rem; color: var(--text2); }
+    .gm-link {
+      display: flex; align-items: center; justify-content: center; gap: .5rem;
+      margin-top: 2.5rem; color: var(--text2); font-family: 'Cormorant Garamond', serif; font-size: 1rem; min-height: 44px;
+      transition: color .2s;
+    }
+    .gm-link:hover { color: var(--text); }
+    .gm-link svg { width: 15px; height: 15px; }
+
+    /* ── CONTACT ── */
+    #contacto { padding: 96px 0; background: transparent; }
+    .c-grid { display: grid; grid-template-columns: 1fr; gap: 3rem; }
+    @media (min-width: 768px) { .c-grid { grid-template-columns: 1fr 1.2fr; align-items: start; } }
+    .c-items { display: flex; flex-direction: column; gap: 1.25rem; margin-top: 2rem; }
+    .c-item  { display: flex; align-items: flex-start; gap: .875rem; }
+    .c-ico   {
+      width: 46px; height: 46px; flex-shrink: 0;
+      background: rgba(184,125,69,.07); border: 1px solid rgba(184,125,69,.2);
+      border-radius: 12px; display: flex; align-items: center; justify-content: center;
+    }
+    .c-ico svg { width: 19px; height: 19px; color: var(--gold2); }
+    .c-lbl { font-family: 'Montserrat', sans-serif; font-size: .68rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--text3); margin-bottom: .2rem; }
+    .c-val { font-family: 'Cormorant Garamond', serif; font-size: 1.05rem; color: var(--text2); line-height: 1.65; }
+    .c-val a { transition: color .2s; }
+    .c-val a:hover { color: var(--gold2); }
+    .c-socs { display: flex; gap: .875rem; margin-top: 2rem; }
+    .c-soc  {
+      width: 46px; height: 46px; background: var(--bg4); border: 1px solid var(--border);
+      border-radius: 12px; display: flex; align-items: center; justify-content: center;
+      transition: border-color .2s, background .2s;
+    }
+    .c-soc:hover { border-color: rgba(184,125,69,.4); background: rgba(184,125,69,.08); }
+    .c-soc svg { width: 19px; height: 19px; color: var(--text2); transition: color .2s; }
+    .c-soc:hover svg { color: var(--gold2); }
+    .map-box { border-radius: var(--r); overflow: hidden; border: 1px solid var(--border); position: relative; }
+    .map-box iframe { display: block; width: 100%; height: 400px; border: none; filter: grayscale(.6) brightness(.75) sepia(.3); }
+    @media (min-width: 768px) { .map-box iframe { height: 460px; } }
+    .map-tap  { position: absolute; inset: 0; display: block; z-index: 1; }
+    @media (min-width: 768px) { .map-tap { display: none; } }
+    .map-open {
+      display: inline-flex; align-items: center; gap: .4rem;
+      margin-top: .875rem; color: var(--text2); font-family: 'Cormorant Garamond', serif; font-size: 1rem; font-weight: 400;
+      min-height: 44px; transition: color .2s;
+    }
+    .map-open:hover { color: var(--gold2); }
+    .map-open svg { width: 14px; height: 14px; }
+
+    /* ── FOOTER ── */
+    footer { background: rgba(0,0,0,0.35); border-top: 1px solid var(--border); padding: 3.5rem 0 2rem; }
+    .f-grid { display: grid; grid-template-columns: 1fr; gap: 2.5rem; margin-bottom: 2.5rem; }
+    @media (min-width: 640px) { .f-grid { grid-template-columns: 2fr 1fr 1fr; } }
+    .f-brand { font-family: 'Bodoni Moda', serif; font-size: 1.4rem; font-weight: 900; letter-spacing: .05em; color: var(--gold2); margin-bottom: .875rem; }
+    .f-p    { font-family: 'Cormorant Garamond', serif; font-size: 1rem; color: var(--text2); line-height: 1.7; max-width: 280px; }
+    .f-h    { font-family: 'Montserrat', sans-serif; font-size: .7rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--text); margin-bottom: 1.1rem; }
+    .f-ul   { list-style: none; display: flex; flex-direction: column; }
+    .f-ul a, .f-ul li { font-family: 'Cormorant Garamond', serif; color: var(--text2); font-size: 1rem; display: inline-block; min-height: 40px; line-height: 40px; transition: color .2s; }
+    .f-ul a:hover { color: var(--gold2); }
+    .f-bot  {
+      border-top: 1px solid var(--border); padding-top: 1.5rem;
+      display: flex; flex-direction: column; gap: .5rem;
+      align-items: center; text-align: center; color: var(--text3); font-family: 'Cormorant Garamond', serif; font-size: .95rem;
+    }
+    @media (min-width: 640px) { .f-bot { flex-direction: row; justify-content: space-between; text-align: left; } }
+
+    /* ── FLOATING CTA ── */
+    #fcta {
+      position: fixed;
+      bottom: calc(1.5rem + env(safe-area-inset-bottom, 0px));
+      right: 1.5rem; z-index: 900;
+      display: flex; align-items: center; gap: .55rem;
+      background: var(--gold2); color: var(--white);
+      padding: .9rem 1.6rem; border-radius: 200px;
+      font-family: 'Montserrat', sans-serif; font-size: .78rem; font-weight: 800;
+      letter-spacing: .06em; text-transform: uppercase;
+      box-shadow: 0 4px 24px rgba(184,125,69,.4);
+      transition: background .2s, transform .15s, box-shadow .2s;
+      min-height: 52px;
+    }
+    #fcta:hover  { background: var(--gold3); transform: translateY(-3px); box-shadow: 0 10px 36px rgba(184,125,69,.55); }
+    #fcta:active { transform: translateY(0); }
+    #fcta svg    { width: 17px; height: 17px; flex-shrink: 0; }
+    #fcta::before {
+      content: ''; position: absolute; inset: -4px; border-radius: 200px;
+      border: 2px solid var(--gold2); opacity: 0;
+      animation: ring 2.5s ease-out infinite;
+    }
+    @keyframes ring { 0% { transform: scale(1); opacity: .5; } 100% { transform: scale(1.28); opacity: 0; } }
+
+    /* ── FADE IN ── */
+    .fi { opacity: 0; transform: translateY(24px); transition: opacity .6s cubic-bezier(0,0,.2,1), transform .6s cubic-bezier(0,0,.2,1); }
+    .fi.in { opacity: 1; transform: translateY(0); }
+    .svc-grid .svc-card:nth-child(2) { transition-delay: .07s; }
+    .svc-grid .svc-card:nth-child(3) { transition-delay: .14s; }
+    .svc-grid .svc-card:nth-child(4) { transition-delay: .21s; }
+
+    /* ── FOCUS VISIBLE ── */
+    :focus-visible { outline: 2px solid var(--gold2); outline-offset: 3px; border-radius: 4px; }
+    .btn:focus-visible, .btn-ghost:focus-visible, .btn-hero:focus-visible,
+    .svc-btn:focus-visible, #fcta:focus-visible, .d-cta:focus-visible { border-radius: 200px; }
+
+    /* ── REDUCED MOTION ── */
+    @media (prefers-reduced-motion: reduce) {
+      .fi { opacity: 1; transform: none; transition: none; }
+      .h-arrow, #fcta::before, .btn-hero::before, .nav-cta::before { animation: none; }
+      .gal-infinite-scroll { animation: none; }
+      html { scroll-behavior: auto; }
+      .h-title, .h-merivo, .h-salon, .h-motto, .h-cta, .h-arrow { opacity: 1 !important; }
+      .h-brk { transform: none !important; transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <a href="#main" class="skip">Ir al contenido principal</a>
+  <div id="prog" aria-hidden="true"></div>
+
+  <!-- ═══ NAVBAR ═══ -->
+  <nav id="nav" aria-label="Navegación principal">
+    <div class="wrap nav-in">
+      <ul class="nav-links" role="list">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#sobre-nosotros">Nosotros</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="drawer">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div id="drawer" role="dialog" aria-modal="true" aria-label="Menú de navegación">
+    <a href="#inicio"         onclick="closeDrawer()">Inicio</a>
+    <a href="#servicios"      onclick="closeDrawer()">Servicios</a>
+    <a href="#galeria"        onclick="closeDrawer()">Galería</a>
+    <a href="#sobre-nosotros" onclick="closeDrawer()">Nosotros</a>
+    <a href="#contacto"       onclick="closeDrawer()">Contacto</a>
+    <a href="https://turnosconqr.com/merivosalon"
+       target="_blank" rel="noopener noreferrer" class="d-cta" onclick="closeDrawer()">Reservar Turno</a>
+  </div>
+
+  <main id="main">
+
+    <!-- ═══ HERO ═══ -->
+    <section id="inicio" aria-label="Inicio">
+      <div class="h-inner">
+
+        <div class="h-chip" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          4.9 · 95 Reseñas Google
+        </div>
+
+        <div class="h-title" aria-label="Mérivo Salon">
+          <div class="h-brand">
+            <span class="h-brk h-brk-l" aria-hidden="true">·</span>
+            <span class="h-merivo">MÉRIVO</span>
+            <span class="h-brk h-brk-r" aria-hidden="true">·</span>
+          </div>
+          <p class="h-salon" aria-hidden="true">S &nbsp; A &nbsp; L &nbsp; O &nbsp; N</p>
+        </div>
+
+        <p class="h-motto">Vivi lo que te mereces.</p>
+
+        <div class="h-cta">
+          <a href="https://turnosconqr.com/merivosalon"
+             target="_blank" rel="noopener noreferrer"
+             class="btn-hero" aria-label="Reservar turno online">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="18" rx="2"/>
+              <line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
+            </svg>
+            <span>Reservar Turno</span>
+          </a>
+          <a href="#servicios" class="btn-outline">
+            Ver servicios
+          </a>
+        </div>
+      </div>
+      <div class="h-arrow" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+      </div>
+    </section>
+
+    <!-- ═══ SERVICES ═══ -->
+    <section id="servicios" aria-label="Servicios y precios">
+      <div class="wrap">
+        <div class="sec-hd fi">
+          <span class="tag">Lo que hacemos</span>
+          <h2 class="h2">Nuestros Servicios</h2>
+          <p class="sub" style="margin:0 auto">Innovando el concepto de la barbería. Técnica, estilo y una experiencia que va mucho más allá del corte.</p>
+          <div class="divider"></div>
+        </div>
+
+        <div class="svc-grid">
+          <!-- Corte de Pelo -->
+          <article class="svc-card fi">
+            <div class="svc-top-row">
+              <div class="svc-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/>
+                  <line x1="20" y1="4" x2="8.12" y2="15.88"/>
+                  <line x1="14.47" y1="14.48" x2="20" y2="20"/>
+                  <line x1="8.12" y1="8.12" x2="12" y2="12"/>
+                </svg>
+              </div>
+              <span class="svc-num" aria-hidden="true">01</span>
+            </div>
+            <div class="svc-body">
+              <h3 class="svc-name">Corte de Pelo</h3>
+              <p class="svc-time">Clásico · Premium</p>
+              <p class="svc-desc">Corte adaptado a tu estilo con técnica de alta precisión. Acabado impecable en cada visita.</p>
+              <a href="https://turnosconqr.com/merivosalon"
+                 target="_blank" rel="noopener noreferrer" class="svc-btn" aria-label="Reservar corte de pelo">Reservar</a>
+            </div>
+          </article>
+
+          <!-- Barba -->
+          <article class="svc-card fi">
+            <div class="svc-top-row">
+              <div class="svc-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="3" width="16" height="8" rx="1.5"/>
+                  <line x1="4" y1="8" x2="20" y2="8"/>
+                  <line x1="9" y1="3" x2="9" y2="8"/>
+                  <line x1="15" y1="3" x2="15" y2="8"/>
+                  <path d="M12 11v10"/><path d="M10 18h4"/>
+                </svg>
+              </div>
+              <span class="svc-num" aria-hidden="true">02</span>
+            </div>
+            <div class="svc-body">
+              <h3 class="svc-name">Corte de Barba</h3>
+              <p class="svc-time">Perfilado · Diseño</p>
+              <p class="svc-desc">Perfilado y diseño con navaja. Acabado limpio y profesional que define tu look.</p>
+              <a href="https://turnosconqr.com/merivosalon"
+                 target="_blank" rel="noopener noreferrer" class="svc-btn" aria-label="Reservar corte de barba">Reservar</a>
+            </div>
+          </article>
+
+          <!-- Combo -->
+          <article class="svc-card fi">
+            <div class="svc-top-row">
+              <div class="svc-icon-box" aria-hidden="true">
+                <div class="svc-icon-duo">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/>
+                    <line x1="20" y1="4" x2="8.12" y2="15.88"/>
+                    <line x1="14.47" y1="14.48" x2="20" y2="20"/>
+                    <line x1="8.12" y1="8.12" x2="12" y2="12"/>
+                  </svg>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="4" y="3" width="16" height="8" rx="1.5"/>
+                    <line x1="4" y1="8" x2="20" y2="8"/>
+                    <line x1="9" y1="3" x2="9" y2="8"/>
+                    <line x1="15" y1="3" x2="15" y2="8"/>
+                    <path d="M12 11v10"/><path d="M10 18h4"/>
+                  </svg>
+                </div>
+              </div>
+              <span class="svc-num" aria-hidden="true">03</span>
+            </div>
+            <div class="svc-body">
+              <h3 class="svc-name">Corte + Barba</h3>
+              <p class="svc-time">El combo completo</p>
+              <p class="svc-desc">La combinación perfecta. Corte y arreglo de barba en una sola visita al mejor precio.</p>
+              <a href="https://turnosconqr.com/merivosalon"
+                 target="_blank" rel="noopener noreferrer" class="svc-btn" aria-label="Reservar combo">Reservar</a>
+            </div>
+          </article>
+
+          <!-- Masaje -->
+          <article class="svc-card fi">
+            <div class="svc-top-row">
+              <div class="svc-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                </svg>
+              </div>
+              <span class="svc-num" aria-hidden="true">04</span>
+            </div>
+            <div class="svc-body">
+              <h3 class="svc-name">Masaje</h3>
+              <p class="svc-time">Experiencia Premium</p>
+              <p class="svc-desc">Una experiencia que va más allá del corte. Relajate y vivé el concepto Mérivo completo.</p>
+              <a href="https://turnosconqr.com/merivosalon"
+                 target="_blank" rel="noopener noreferrer" class="svc-btn" aria-label="Reservar masaje">Reservar</a>
+            </div>
+          </article>
+        </div>
+
+        <div style="text-align:center; margin-top: 2.5rem;">
+          <a href="https://drive.google.com/file/d/1Us771kNyIhbFJwPN_5rvPZwoR8fv8Q1z/view?usp=sharing"
+             target="_blank" rel="noopener noreferrer"
+             class="btn-ghost" aria-label="Ver menú completo de servicios y beneficios">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+              <polyline points="14 2 14 8 20 8"/>
+            </svg>
+            Ver menú completo de servicios
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ GALLERY ═══ -->
+    <section id="galeria" aria-label="Galería de trabajos">
+      <div class="wrap">
+        <div class="sec-hd fi">
+          <span class="tag">Nuestro trabajo</span>
+          <h2 class="h2">Galería</h2>
+          <p class="sub" style="margin:0 auto">Cada corte cuenta una historia. Mirá algunos de nuestros trabajos más recientes.</p>
+          <div class="divider"></div>
+        </div>
+      </div>
+      <div style="margin-top: 2.5rem; overflow: hidden;">
+        <div class="gal-scroll-container fi">
+          <div class="gal-infinite-scroll">
+            <div class="gal-image-item"><img src="fotos/galeria1.jpg" alt="Trabajo en Mérivo Salon" loading="lazy"></div>
+            <div class="gal-image-item"><img src="fotos/galeria2.jpg" alt="Trabajo en Mérivo Salon" loading="lazy"></div>
+            <div class="gal-image-item"><img src="fotos/galeria3.jpg" alt="Trabajo en Mérivo Salon" loading="lazy"></div>
+            <div class="gal-image-item"><img src="fotos/galeria4.jpg" alt="Trabajo en Mérivo Salon" loading="lazy"></div>
+            <div class="gal-image-item"><img src="fotos/galeria5.jpg" alt="Trabajo en Mérivo Salon" loading="lazy"></div>
+            <div class="gal-image-item"><img src="fotos/galeria6.jpg" alt="Trabajo en Mérivo Salon" loading="lazy"></div>
+            <!-- duplicadas para loop infinito -->
+            <div class="gal-image-item"><img src="fotos/galeria1.jpg" alt="Trabajo en Mérivo Salon" loading="lazy"></div>
+            <div class="gal-image-item"><img src="fotos/galeria2.jpg" alt="Trabajo en Mérivo Salon" loading="lazy"></div>
+            <div class="gal-image-item"><img src="fotos/galeria3.jpg" alt="Trabajo en Mérivo Salon" loading="lazy"></div>
+            <div class="gal-image-item"><img src="fotos/galeria4.jpg" alt="Trabajo en Mérivo Salon" loading="lazy"></div>
+            <div class="gal-image-item"><img src="fotos/galeria5.jpg" alt="Trabajo en Mérivo Salon" loading="lazy"></div>
+            <div class="gal-image-item"><img src="fotos/galeria6.jpg" alt="Trabajo en Mérivo Salon" loading="lazy"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ REDES ═══ -->
+    <section id="redes" aria-label="Seguinos en redes sociales">
+      <div class="wrap">
+        <div class="redes-inner">
+          <div class="redes-top fi">
+            <span class="tag">Redes sociales</span>
+            <p class="redes-handle"><span>@salonmerivo</span></p>
+            <p class="redes-sub">Seguinos en Instagram y TikTok. Todos los días subimos contenido nuevo con los últimos trabajos y novedades.</p>
+          </div>
+
+          <div class="redes-btns fi">
+            <a href="https://www.instagram.com/merivosalon/" target="_blank" rel="noopener noreferrer"
+               class="btn" aria-label="Seguir a @salonmerivo en Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5"/>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+              </svg>
+              Ver en Instagram
+            </a>
+            <a href="https://www.tiktok.com/@salonmerivo" target="_blank" rel="noopener noreferrer"
+               class="btn" aria-label="Seguir a @salonmerivo en TikTok">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" width="18" height="18">
+                <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.77a4.85 4.85 0 0 1-1.01-.08z"/>
+              </svg>
+              TikTok
+            </a>
+            <a href="https://wa.me/5491145661832?text=Hola!%20Quiero%20info%20sobre%20M%C3%A9rivo%20Salon"
+               target="_blank" rel="noopener noreferrer"
+               class="btn-ghost" aria-label="Escribir por WhatsApp">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+              </svg>
+              WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ ABOUT ═══ -->
+    <section id="sobre-nosotros" aria-label="Sobre nosotros">
+      <div class="wrap">
+        <div class="about-grid">
+          <div class="about-img fi">
+            <img src="fotos/local.jpg"
+                 alt="Interior de Mérivo Salon en Buenos Aires"
+                 loading="lazy" width="800" height="1000">
+            <div class="about-badge">
+              <div class="about-badge-n">4.9</div>
+              <div class="about-badge-t">Google ★</div>
+            </div>
+          </div>
+
+          <div class="fi">
+            <span class="tag">Quiénes somos</span>
+            <h2 class="h2">Más que una barbería,<br>una experiencia.</h2>
+
+            <p class="about-p">Mérivo nació con una idea clara: <em>innovar el concepto de la barbería</em>. Creamos un espacio donde el lujo y el buen trato van de la mano, donde cada visita es una experiencia completa que va más allá del corte.</p>
+
+            <p class="about-p">Nuestro equipo de profesionales trabaja cada turno con dedicación y pasión, adaptando el servicio a cada persona. Desde el momento que entrás hasta que salís, <strong>vivi lo que te mereces.</strong></p>
+
+            <p class="about-p">Café, buena onda y resultados que hablan por sí solos. En Av. Entre Ríos 950, Buenos Aires, te esperamos.</p>
+
+            <div class="team-row" aria-label="Destacados del servicio">
+              <span class="team-chip">Cortes</span>
+              <span class="team-chip">Barba</span>
+              <span class="team-chip">Masajes</span>
+              <span class="team-chip">Café ☕</span>
+            </div>
+
+            <div class="chk-grid">
+              <div class="chk">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                Reserva online 24/7
+              </div>
+              <div class="chk">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                Profesionales top
+              </div>
+              <div class="chk">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                Experiencia de lujo
+              </div>
+              <div class="chk">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                Av. Entre Ríos 950
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ REVIEWS ═══ -->
+    <section id="resenas" aria-label="Reseñas de clientes">
+      <div class="wrap">
+        <div class="sec-hd fi">
+          <h2 class="h2">lo que dicen ustedes</h2>
+          <div class="rv-stars-row" aria-label="4.9 estrellas en Google Maps">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="rv-sub">4.9 · Basado en 95 reseñas de Google Maps</p>
+          <div class="divider"></div>
+        </div>
+
+        <div class="rv-grid">
+          <article class="rv-card fi">
+            <div class="rv-s" aria-label="5 estrellas">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <p class="rv-txt">"Muy buena la atención, los barberos muy profesionales, el ambiente es muy agradable, da gusto ir. Me sentí muy bien atendido!! Gracias!!"</p>
+            <div class="rv-auth">
+              <div class="rv-av" style="background:#5c6bc0;" aria-hidden="true">H</div>
+              <div>
+                <div class="rv-name">Hernan</div>
+                <div class="rv-src" style="display:flex;align-items:center;gap:4px;">
+                  <svg width="11" height="11" viewBox="0 0 24 24" aria-hidden="true"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+                  Google Maps · Local Guide
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="rv-card fi">
+            <div class="rv-s" aria-label="5 estrellas">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <p class="rv-txt">"Una locura la experiencia que se vive ahí, y hablo más allá del corte. La verdad muy buena atención también. Yo lo súper recomiendo."</p>
+            <div class="rv-auth">
+              <div class="rv-av" style="background:#e91e8c;" aria-hidden="true">J</div>
+              <div>
+                <div class="rv-name">Jonas Cabrera</div>
+                <div class="rv-src" style="display:flex;align-items:center;gap:4px;">
+                  <svg width="11" height="11" viewBox="0 0 24 24" aria-hidden="true"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+                  Google Maps
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="rv-card fi">
+            <div class="rv-s" aria-label="5 estrellas">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <p class="rv-txt">"Excelente lugar, gran atención, buen nivel de corte y muy buen café. 10/10."</p>
+            <div class="rv-auth">
+              <div class="rv-av" style="background:#43a047;" aria-hidden="true">P</div>
+              <div>
+                <div class="rv-name">Pedro Almiron</div>
+                <div class="rv-src" style="display:flex;align-items:center;gap:4px;">
+                  <svg width="11" height="11" viewBox="0 0 24 24" aria-hidden="true"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+                  Google Maps
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <a href="https://www.google.com/maps/place/M%C3%A9rivo/@-34.6196491,-58.3915169,17z"
+           target="_blank" rel="noopener noreferrer"
+           class="gm-link" aria-label="Ver todas las reseñas en Google Maps">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+          Ver las 95 reseñas en Google Maps
+        </a>
+      </div>
+    </section>
+
+    <!-- ═══ CONTACT ═══ -->
+    <section id="contacto" aria-label="Contacto y ubicación">
+      <div class="wrap">
+        <div class="c-grid">
+          <div class="fi">
+            <span class="tag">Cómo encontrarnos</span>
+            <h2 class="h2">Contacto</h2>
+            <div class="c-items">
+              <div class="c-item">
+                <div class="c-ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="c-lbl">Dirección</div>
+                  <div class="c-val">
+                    <a href="https://www.google.com/maps/place/M%C3%A9rivo/@-34.6196491,-58.3915169,17z"
+                       target="_blank" rel="noopener noreferrer" aria-label="Ver en Google Maps">
+                      Av. Entre Ríos 950<br>C1080ABQ · Buenos Aires
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="c-item">
+                <div class="c-ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="c-lbl">Horarios</div>
+                  <div class="c-val">
+                    Lunes a Sábados<br>
+                    <strong>11:00 – 20:00 hs</strong><br>
+                    <span style="font-size:.8rem;color:var(--text3)">Domingos cerrado</span>
+                  </div>
+                </div>
+              </div>
+              <div class="c-item">
+                <div class="c-ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2.24h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.18 6.18l.91-.9a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="c-lbl">Teléfono</div>
+                  <div class="c-val"><a href="tel:+5491145661832" aria-label="Llamar al 011 15-4566-1832">011 15-4566-1832</a></div>
+                </div>
+              </div>
+              <div class="c-item">
+                <div class="c-ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="c-lbl">WhatsApp</div>
+                  <div class="c-val">
+                    <a href="https://wa.me/5491145661832?text=Hola!%20Quiero%20info%20sobre%20M%C3%A9rivo%20Salon"
+                       target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+                      Escribinos por WhatsApp
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="c-socs" aria-label="Redes sociales">
+              <a href="https://www.instagram.com/merivosalon/" target="_blank" rel="noopener noreferrer"
+                 class="c-soc" aria-label="Instagram @salonmerivo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5"/>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                </svg>
+              </a>
+              <a href="https://www.tiktok.com/@salonmerivo" target="_blank" rel="noopener noreferrer"
+                 class="c-soc" aria-label="TikTok @salonmerivo">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" width="19" height="19">
+                  <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.77a4.85 4.85 0 0 1-1.01-.08z"/>
+                </svg>
+              </a>
+              <a href="https://wa.me/5491145661832?text=Hola!%20Quiero%20info%20sobre%20M%C3%A9rivo%20Salon"
+                 target="_blank" rel="noopener noreferrer" class="c-soc" aria-label="WhatsApp">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                </svg>
+              </a>
+              <a href="https://turnosconqr.com/merivosalon"
+                 target="_blank" rel="noopener noreferrer" class="c-soc" aria-label="Reservar turno online">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="2"/>
+                  <line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="fi">
+            <div class="map-box">
+              <iframe
+                src="https://maps.google.com/maps?q=Av.+Entre+R%C3%ADos+950+Buenos+Aires+Argentina&z=16&output=embed"
+                title="Ubicación de Mérivo Salon en Google Maps"
+                allowfullscreen loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                aria-label="Mapa: Mérivo Salon, Av. Entre Ríos 950, Buenos Aires"
+              ></iframe>
+              <a href="https://www.google.com/maps/place/M%C3%A9rivo/@-34.6196491,-58.3915169,17z"
+                 target="_blank" rel="noopener noreferrer"
+                 class="map-tap" aria-hidden="true" tabindex="-1"></a>
+            </div>
+            <a href="https://www.google.com/maps/place/M%C3%A9rivo/@-34.6196491,-58.3915169,17z"
+               target="_blank" rel="noopener noreferrer" class="map-open" aria-label="Abrir en Google Maps">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                <polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/>
+              </svg>
+              Abrir en Google Maps
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer>
+    <div class="wrap">
+      <div class="f-grid">
+        <div>
+          <div class="f-brand">MÉRIVO</div>
+          <p class="f-p">Salon de lujo en Buenos Aires. Cortes, barba, masajes y más. Innovando el concepto de la barbería. Reservá tu turno online.</p>
+        </div>
+        <nav aria-label="Pie de página — secciones">
+          <h4 class="f-h">Secciones</h4>
+          <ul class="f-ul" role="list">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#sobre-nosotros">Nosotros</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h4 class="f-h">Contacto</h4>
+          <ul class="f-ul" role="list">
+            <li><a href="tel:+5491145661832">011 15-4566-1832</a></li>
+            <li><a href="https://www.instagram.com/merivosalon/" target="_blank" rel="noopener noreferrer">@salonmerivo</a></li>
+            <li><a href="https://turnosconqr.com/merivosalon" target="_blank" rel="noopener noreferrer">Reservar turno</a></li>
+            <li>Av. Entre Ríos 950, CABA</li>
+          </ul>
+        </div>
+      </div>
+      <div class="f-bot">
+        <p>© <span id="yr"></span> Mérivo Salon · Todos los derechos reservados</p>
+        <p>Buenos Aires · Argentina</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══ FLOATING CTA ═══ -->
+  <a href="https://turnosconqr.com/merivosalon"
+     target="_blank" rel="noopener noreferrer"
+     id="fcta" aria-label="Reservar turno online">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+      <rect x="3" y="4" width="18" height="18" rx="2"/>
+      <line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
+    </svg>
+    Reservar
+  </a>
+
+  <script>
+    const nav    = document.getElementById('nav');
+    const burger = document.getElementById('burger');
+    const drawer = document.getElementById('drawer');
+    const prog   = document.getElementById('prog');
+    let lastY = 0, rafPending = false;
+
+    function tick() {
+      const y     = window.scrollY;
+      const total = document.documentElement.scrollHeight - innerHeight;
+      prog.style.width = total > 0 ? (y / total * 100) + '%' : '0';
+      nav.classList.toggle('scrolled', y > 60);
+      if (y > lastY + 4 && y > 120) nav.classList.add('hide');
+      else if (y < lastY - 4)       nav.classList.remove('hide');
+      lastY = y;
+      rafPending = false;
+    }
+    window.addEventListener('scroll', () => {
+      if (!rafPending) { requestAnimationFrame(tick); rafPending = true; }
+    }, { passive: true });
+
+    function closeDrawer() {
+      burger.classList.remove('open');
+      drawer.classList.remove('open');
+      burger.setAttribute('aria-expanded', 'false');
+    }
+    burger.addEventListener('click', () => {
+      const open = drawer.classList.toggle('open');
+      burger.classList.toggle('open', open);
+      burger.setAttribute('aria-expanded', String(open));
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && drawer.classList.contains('open')) {
+        closeDrawer(); burger.focus();
+      }
+    });
+
+    /* Fade-in on scroll */
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.07, rootMargin: '0px 0px -40px 0px' });
+    document.querySelectorAll('.fi').forEach(el => io.observe(el));
+
+    /* Active nav link */
+    const secs  = document.querySelectorAll('section[id]');
+    const navAs = document.querySelectorAll('.nav-links a[href^="#"]');
+    function setActive() {
+      let cur = '';
+      secs.forEach(s => { if (window.scrollY >= s.offsetTop - 100) cur = s.id; });
+      navAs.forEach(a => {
+        a.removeAttribute('aria-current');
+        if (a.getAttribute('href') === '#' + cur) a.setAttribute('aria-current', 'page');
+      });
+    }
+    window.addEventListener('scroll', setActive, { passive: true });
+
+    document.getElementById('yr').textContent = new Date().getFullYear();
+
+    /* ── HERO ANIMATION ── */
+    (function () {
+      var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var title   = document.querySelector('.h-title');
+      var brkL    = document.querySelector('.h-brk-l');
+      var brkR    = document.querySelector('.h-brk-r');
+      var merivo  = document.querySelector('.h-merivo');
+      var salon   = document.querySelector('.h-salon');
+      var motto   = document.querySelector('.h-motto');
+      var cta     = document.querySelector('.h-cta');
+      var arrow   = document.querySelector('.h-arrow');
+
+      function reveal(el, delay, dur) {
+        if (!el) return;
+        setTimeout(function () {
+          el.style.transition = 'opacity ' + (dur || '.6s') + ' ease-out';
+          el.style.opacity    = '1';
+        }, delay);
+      }
+
+      if (reduced) {
+        [title, merivo, salon, motto, cta, arrow].forEach(function (el) {
+          if (el) el.style.opacity = '1';
+        });
+        return;
+      }
+
+      /* Medimos el ancho de "MÉRIVO" para separar los puntos desde el centro */
+      var merivoW = merivo ? merivo.offsetWidth : 0;
+      var offset  = Math.round(merivoW / 2 + 8);
+
+      if (brkL) brkL.style.transform = 'translateX(' + offset + 'px)';
+      if (brkR) brkR.style.transform = 'translateX(-' + offset + 'px)';
+
+      if (title) title.style.opacity = '1';
+
+      requestAnimationFrame(function () {
+        requestAnimationFrame(function () {
+          var ease = '1s cubic-bezier(0.16, 1, 0.3, 1)';
+          if (brkL) { brkL.style.transition = 'transform ' + ease; brkL.style.transform = 'translateX(0)'; }
+          if (brkR) { brkR.style.transition = 'transform ' + ease; brkR.style.transform = 'translateX(0)'; }
+        });
+      });
+
+      reveal(merivo, 500, '.5s');
+      reveal(salon,  800, '.5s');
+      reveal(motto,  1050);
+      reveal(cta,    1350);
+      reveal(arrow,  1700, '.8s');
+    }());
+  </script>
+
+</body>
+</html>
